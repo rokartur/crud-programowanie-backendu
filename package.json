@@ -10,9 +10,10 @@
     "test": "bun test"
   },
   "dependencies": {
+    "@elysiajs/swagger": "^1.2.0",
     "drizzle-orm": "^0.38.3",
     "elysia": "^1.2.10",
-    "@elysiajs/swagger": "^1.2.0",
+    "elysia-rate-limit": "^4.4.2",
     "postgres": "^3.4.5"
   },
   "devDependencies": {
