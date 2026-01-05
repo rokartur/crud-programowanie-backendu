@@ -1,0 +1,7 @@
+node_modules
+drizzle
+.git
+.gitignore
+.DS_Store
+README.md
+*.log
