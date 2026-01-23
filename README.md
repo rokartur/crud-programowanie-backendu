@@ -29,6 +29,27 @@
 └── drizzle/                # Generated migrations
 ```
 
+## Architecture
+
+The application follows a layered architecture pattern:
+1.  **Client Layer**: Any HTTP client (curl, browser, frontend app) sends requests to the API.
+2.  **Controller/Route Layer** (`src/routes/`): ElysiaJS handles incoming HTTP requests, performs input validation, and routes them to the appropriate logic.
+3.  **Data Access Layer** (`src/db/`): Drizzle ORM provides a type-safe interface to interact with the database.
+4.  **Persistence Layer**: PostgreSQL stores the persistent data (Todo items).
+
+The application is containerized using Docker, ensuring consistent environments across development and production.
+
+## Tool Usage & Methodology
+
+This project utilizes a standard set of software engineering tools:
+
+*   **Git (Version Control)**: Used for tracking changes, maintaining project history, and enabling safe experimentation through branching.
+*   **Bun & npm (Dependency Management)**: Manages external libraries (like Elysia, Drizzle) and project scripts.
+*   **Docker & Docker Compose (Automation)**: Automates the setup of the runtime environment (Database + API), eliminating "works on my machine" issues.
+*   **GitHub Actions (CI)**: Automates the testing process on every code change to ensure regression testing.
+*   **Bun Test (Testing)**: Provides automated verification of business logic (CRUD operations) to ensure reliability and facilitate refactoring.
+*   **Swagger (Documentation)**: Offers interactive API documentation for developers.
+
 ## Data Model
 
 ### Todo
